@@ -19,19 +19,18 @@ export default function TopProducts() {
             TOP PRODUCTS
           </span>
           <h2 className="font-display font-extrabold leading-[1.14] tracking-tight text-[28px] sm:text-[34px] lg:text-[40px] my-4">
-            Explore Our Range of Bakery Slicing Machines
+            Our Bakery Machinery Range
           </h2>
           <p className="text-[15.5px] text-[#5b564d] leading-relaxed">
-            J. S. Engineering offers specialized bakery machines for businesses with different
-            product processing requirements. Each machine is designed for a particular application,
-            helping bakery businesses identify equipment according to the products they manufacture.
+            Every bakery has different production needs, and the right equipment helps maintain
+            consistency in daily operations. We offer:
           </p>
         </Reveal>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {topProducts.map((p, i) => (
-            <Reveal key={p.name} delay={i * 0.05}>
-              <div className="blade-corner bg-white border border-black/10 rounded-2xl overflow-hidden group hover:-translate-y-1.5 hover:shadow-[0_26px_50px_rgba(21,19,15,0.14)] transition-all duration-300">
+            <Reveal key={p.name} delay={i * 0.05} className="h-full">
+              <div className="blade-corner h-full flex flex-col bg-white text-ink border border-black/10 rounded-2xl overflow-hidden group hover:-translate-y-1.5 hover:shadow-[0_26px_50px_rgba(21,19,15,0.14)] transition-all duration-300">
                 <div className="h-[300px] relative overflow-hidden ">
                   <Image
                     src={p.image}
@@ -43,9 +42,11 @@ export default function TopProducts() {
                     }`}
                   />
                 </div>
-                <div className="p-6">
-                  <p className="font-display text-lg font-extrabold mb-2 min-h-[56px]">{p.name}</p>
-                  <p className="text-[13.8px] text-[#5b564d] leading-relaxed mb-4 min-h-[42px]">{p.description}</p>
+                <div className="p-6 flex-1 flex flex-col">
+                  <h3 className="font-display text-lg font-extrabold mb-2 min-h-[56px]">
+                    {i + 1}. {p.name}
+                  </h3>
+                  <p className="text-[13.8px] text-[#5b564d] leading-relaxed mb-4 flex-1">{p.description}</p>
                   <div className="flex items-center justify-between gap-2.5 border-t border-black/10 pt-4">
                     <a
                       href="#contact"
@@ -65,26 +66,6 @@ export default function TopProducts() {
                     </a>
                   </div>
                 </div>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-20">
-          {topProducts.map((p, i) => (
-            <Reveal
-              key={p.name}
-              delay={(i % 2) * 0.06}
-              className="relative bg-white border border-black/10 rounded-2xl p-7 sm:p-8"
-            >
-              <h3 className="font-display font-extrabold text-[19px] sm:text-[21px] leading-snug mb-4 flex items-baseline gap-3">
-                <span className="text-ember text-[15px] tracking-wide">{String(i + 1).padStart(2, "0")}</span>
-                {p.name}
-              </h3>
-              <div className="space-y-3 text-[15px] text-[#4a453e] leading-relaxed">
-                {p.details.map((d) => (
-                  <p key={d}>{d}</p>
-                ))}
               </div>
             </Reveal>
           ))}

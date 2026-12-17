@@ -57,7 +57,7 @@ export default function Counters() {
   const inView = useInView(ref, { once: true, amount: 0.4 });
 
   return (
-    <div className="max-w-content mx-auto px-6 relative z-[5] mt-10 sm:mt-12">
+    <div className="max-w-content mx-auto px-6 relative z-[5] pb-24">
       <div
         ref={ref}
         className="bg-white rounded-2xl shadow-[0_26px_60px_rgba(21,19,15,0.16)] border border-black/10 grid grid-cols-2 sm:grid-cols-5"

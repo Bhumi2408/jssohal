@@ -4,120 +4,93 @@ export type TopProduct = {
   tag: string;
   image: string;
   imageFit?: "cover" | "contain";
-  details: string[];
 };
 
 export const topProducts: TopProduct[] = [
   {
     name: "High Speed Bread Slicer",
-    description: "Designed for bakeries that need to slice bread efficiently during regular production.",
+    description:
+      "Designed for commercial bakeries and bread manufacturing units, it speeds up slicing and prepares bread for packaging and distribution.",
     tag: "BEST SELLER",
     image: "/high-speed-bread-slicer.webp",
-    details: [
-      "A High Speed Bread Slicer is designed for bakeries that need to slice bread efficiently during regular production. Bread slicing is an important stage in commercial bakery operations, particularly when products need to be prepared for packaging and distribution.",
-      "This machine helps streamline the bread slicing process and supports businesses handling regular bread production. It is suitable for commercial bakeries and bread manufacturing units looking for dedicated bread slicing equipment.",
-      "Before selecting a bread slicer, businesses should consider their daily production requirements, bread dimensions and desired slicing specifications. These factors help determine whether a particular machine is suitable for their production process.",
-    ],
   },
   {
     name: "High Speed Toast Slicer",
-    description: "Specialized equipment for consistent toast slicing ahead of handling, packaging and distribution.",
+    description:
+      "Built for bakeries and food units that manufacture toast, it provides dedicated equipment for regular toast slicing.",
     tag: "POPULAR",
     image: "/high-speed-toast-slicer.webp",
-    details: [
-      "The High Speed Toast Slicer is designed for bakery businesses that require specialized equipment for toast slicing. Toast products need consistent slicing to support further handling, packaging and distribution.",
-      "Using a dedicated toast slicing machine can help organize this stage of bakery production. It is suitable for commercial bakeries and food production units that regularly manufacture toast products.",
-      "When choosing a toast slicer, businesses should evaluate their production volume, product dimensions and slicing requirements. Selecting suitable equipment can help maintain an organized production workflow.",
-    ],
   },
   {
     name: "Gravity Bread Slicer",
-    description: "Bread slicing through a gravity-based feeding mechanism.",
+    description:
+      "Uses a gravity-based feeding mechanism, making it a good option for businesses that need specialized bread slicing equipment.",
     tag: "COMPACT",
     image: "/gravity-slicer.webp",
-    details: [
-      "The Gravity Bread Slicer is designed for bread slicing through a gravity-based feeding mechanism. It provides a specialized option for bakeries looking for equipment suited to their bread processing requirements.",
-      "Different bakery businesses may have different production volumes and operating preferences. Therefore, it is important to understand the working mechanism and application of a bread slicing machine before making a purchase.",
-      "J. S. Engineering offers Gravity Bread Slicers as part of its machinery range, giving businesses another option to consider for their bread slicing operations.",
-    ],
   },
   {
     name: "Cake Slicing Machine",
-    description: "Cuts cakes into portions for further handling, packaging or display.",
+    description:
+      "Cuts cakes into portions for packaging, handling and display, suited to commercial bakeries with regular cake production.",
     tag: "PRECISION",
     image: "/high-speed-cake-slicer.webp",
-    details: [
-      "A Cake Slicing Machine is designed to cut cakes into portions for further handling, packaging or display. Cake slicing requires attention to portion size and cutting consistency, particularly for businesses involved in regular cake production.",
-      "Commercial bakeries and cake manufacturers can consider dedicated cake slicing equipment according to their product types and production requirements.",
-      "Before selecting a cake slicing machine, businesses should evaluate the dimensions of their cakes, required portion sizes and expected production volume. These considerations help identify suitable equipment for their cake processing operations.",
-    ],
   },
   {
     name: "Round Roll Slicing Machine",
-    description: "Developed for bakery businesses that manufacture and process round rolls.",
+    description: "A dedicated solution for slicing round rolls and similar round bakery products.",
     tag: "SPECIALIST",
     image: "/High-Speed-Round-Roll-Toast-Slicing-Machine.webp",
-    details: [
-      "The Round Roll Slicing Machine is developed for bakery businesses that manufacture and process round rolls. Since round bakery products have a different shape from regular bread loaves, they may require equipment designed specifically for their slicing application.",
-      "This machine helps businesses address their round roll slicing requirements as part of their regular production process. It is relevant for commercial bakeries and food production units manufacturing round bakery products.",
-      "When selecting this machine, businesses should consider the dimensions of their rolls, desired slicing results and production requirements.",
-    ],
   },
   {
     name: "Bakery Projects & Consultancy",
-    description: "Support with bakery setup planning and machinery requirements.",
+    description:
+      "We help you plan a new bakery unit, from understanding your equipment needs to setting up production.",
     tag: "CONSULTANCY",
     image: "/consultaion.webp",
     imageFit: "contain",
-    details: [
-      "Starting a new bakery production unit or planning to improve an existing facility requires proper machinery selection and production planning. Businesses need to understand which machines are required for their products and how different equipment fits into their production setup.",
-      "J. S. Engineering also provides Bakery Projects & Consultancy to support businesses with their bakery setup planning and machinery requirements.",
-      "This service can be useful for entrepreneurs planning a commercial bakery, existing bakery owners considering production expansion and businesses evaluating machinery for specific bakery applications.",
-      "Understanding the production process before purchasing equipment can help businesses plan their machinery requirements more effectively.",
-    ],
   },
 ];
 
 export const faqs = [
   {
-    q: "Who is the best bakery machine manufacturer in Delhi?",
-    a: "J. S. Engineering is an established bakery machine manufacturer in Delhi with manufacturing experience dating back to 1948. The company offers bread slicers, toast slicers, cake slicing machines and other specialized bakery equipment.",
+    q: "Which is a reliable bakery machine manufacturer in Delhi NCR?",
+    a: "J. S. Engineering is an established bakery machine manufacturer in Delhi NCR with a legacy dating back to 1948. It offers specialized bakery slicing machines and bakery project consultancy.",
   },
   {
     q: "Where can I find a bakery machine manufacturer in Delhi?",
-    a: "You can contact J. S. Engineering at C-57, Wazirpur Industrial Area, Delhi – 110052, to explore its bakery machinery range and discuss your business requirements.",
+    a: "J. S. Engineering is located at C-57, Wazirpur Industrial Area, Delhi – 110052. It manufactures machinery for commercial bakeries and food-processing businesses.",
   },
   {
     q: "What types of bakery machines does J. S. Engineering offer?",
-    a: "J. S. Engineering offers High Speed Bread Slicers, High Speed Toast Slicers, Gravity Bread Slicers, Cake Slicing Machines, Round Roll Slicing Machines and Bakery Projects & Consultancy.",
+    a: "High Speed Bread Slicers, High Speed Toast Slicers, Gravity Bread Slicers, Cake Slicing Machines and Round Roll Slicing Machines.",
   },
   {
-    q: "Which machine is suitable for commercial bread slicing?",
-    a: "A High Speed Bread Slicer is designed for commercial bread slicing applications. The suitable machine depends on your bread dimensions, production volume and slicing requirements.",
+    q: "Which machine is best for commercial bread slicing?",
+    a: "A High Speed Bread Slicer is made for commercial bread slicing. The right choice depends on your bread dimensions, production capacity and slicing requirements.",
   },
   {
-    q: "What is the difference between a High Speed Bread Slicer and a Gravity Bread Slicer?",
-    a: "A High Speed Bread Slicer is designed for high-speed bread slicing applications, while a Gravity Bread Slicer uses a gravity-based feeding mechanism. The choice depends on your production requirements and preferred machine application.",
+    q: "Does J. S. Engineering manufacture toast slicing machines?",
+    a: "Yes. We offer High Speed Toast Slicers for bakeries and food units that need dedicated toast slicing equipment.",
   },
   {
-    q: "Which machine is used for slicing toast?",
-    a: "A High Speed Toast Slicer is designed specifically for toast slicing requirements in commercial bakeries and food production units.",
+    q: "What is a Gravity Bread Slicer used for?",
+    a: "It slices bread using a gravity-based feeding mechanism and suits bakeries that want specialized bread slicing equipment.",
   },
   {
-    q: "Can a cake slicing machine be used in commercial bakeries?",
-    a: "Yes, a Cake Slicing Machine is designed for cake portioning applications and can be considered by commercial bakeries and cake manufacturers according to their production needs.",
+    q: "Which machine is used for cake slicing in bakeries?",
+    a: "A Cake Slicing Machine cuts cakes into portions for handling, packaging and display.",
+  },
+  {
+    q: "How many years of experience does J. S. Engineering have?",
+    a: "More than 75 years. The company was founded in 1948 by S. Jaswant Singh Sohal and has continued across three generations.",
   },
   {
     q: "Does J. S. Engineering provide bakery project consultancy?",
-    a: "Yes, J. S. Engineering offers Bakery Projects & Consultancy to help businesses understand their bakery setup and machinery requirements.",
+    a: "Yes. Our Bakery Projects & Consultancy service helps you understand your machinery requirements and plan your production setup.",
   },
   {
-    q: "What should I consider before purchasing bakery machinery?",
-    a: "Consider the product application, production volume, machine specifications, available space, operating requirements and suitability for your bakery products.",
-  },
-  {
-    q: "How can I get a quotation for bakery machines from J. S. Engineering?",
-    a: "You can contact J. S. Engineering through its website or visit its Wazirpur Industrial Area facility in Delhi to discuss your machinery requirements and request product details or a quotation.",
+    q: "Why should I choose J. S. Engineering for bakery machinery?",
+    a: "We offer a legacy since 1948, 5000+ machines delivered, a specialized slicing range and consultancy support, serving customers in India and abroad.",
   },
 ];
 

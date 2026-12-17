@@ -32,26 +32,23 @@ export default function About() {
           />
           <div className="space-y-4 text-[15.5px] text-[#4a453e] leading-relaxed">
             <p>
-              J. S. Engineering is an experienced{" "}
+              Looking for a dependable{" "}
               <a href="/#contact" className="font-semibold text-ember hover:underline">
-                Bakery Machine Manufacturer
+                bakery machine manufacturer
               </a>{" "}
-              based in Delhi, India, specializing in bakery machinery for commercial bakeries and food
-              production businesses. Established in 1948, the company has developed its manufacturing
-              experience across three generations. With a strong understanding of bakery production
-              requirements, we offer specialized machines designed for different slicing applications.
+              for your commercial bakery or food production unit? J. S. Engineering is a Delhi-based
+              manufacturer of bakery slicing machinery, established in 1948 and now run by its third
+              generation.
             </p>
             <p>
-              Our product range includes High Speed Bread Slicers, High Speed Toast Slicers, Gravity
-              Bread Slicers, Cake Slicing Machines and Round Roll Slicing Machines. Along with
-              machinery, we also provide Bakery Projects &amp; Consultancy to support businesses in
-              planning their bakery production facilities.
+              With 75+ years of experience, 5000+ machines delivered and 95% customer satisfaction, we
+              supply bakeries and food-processing businesses across India and abroad. Our range
+              includes High Speed Bread Slicers, High Speed Toast Slicers, Gravity Bread Slicers, Cake
+              Slicing Machines and Round Roll Slicing Machines.
             </p>
             <p>
-              Whether you operate a commercial bakery, a bread manufacturing unit or a food processing
-              business, choosing suitable machinery is important for maintaining production efficiency
-              and product consistency. At J. S. Engineering, we focus on providing practical bakery
-              machinery solutions according to the operational requirements of different businesses.
+              Whether you are starting a new bakery, expanding your facility or upgrading existing
+              equipment, we help you choose machinery that fits your production needs.
             </p>
           </div>
           <div className="border-l-[3px] border-ember bg-paper-2 rounded-r-lg px-5 py-4 my-6 text-[15px] font-medium text-ink-3">

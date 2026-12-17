@@ -20,18 +20,14 @@ import Footer from "@/components/Footer";
 import Floaters from "@/components/Floaters";
 import { homeSchema } from "@/lib/schema";
 
-const title = "Best Bakery Machine Manufacturer in Delhi | J. S. Engineering";
+const title = "Bakery Machine Manufacturer in Delhi NCR | J. S. Engineering";
 const description =
-  "J. S. Engineering is a trusted bakery machine manufacturer in Delhi NCR. Explore bread slicers, toast slicers, cake slicing machines and more. Contact us now!";
+  "J. S. Engineering is a Delhi bakery machine manufacturer since 1948. Bread, toast, cake and round roll slicers plus bakery consultancy. Request a quote.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
   description,
-  keywords: [
-    "Bakery Machine Manufacturer",
-    "Bakery Machine Manufacturer in Delhi",
-    "Best Bakery Machine Manufacturer in Delhi NCR",
-  ],
+  keywords: ["Bakery Machine Manufacturer", "Bakery Machine Manufacturer in Delhi NCR"],
   alternates: { canonical: "/" },
   openGraph: { title, description, type: "website", url: "/", siteName: "J. S. Engineering" },
   twitter: { card: "summary_large_image", title, description },
@@ -49,11 +45,11 @@ export default function Home() {
 
       <div id="home">
         <Hero />
-        <Counters />
       </div>
 
       {/* Section order follows the SEO content brief */}
       <About />
+      <Counters />
       <Heritage />
       <Expertise />
       <TopProducts />

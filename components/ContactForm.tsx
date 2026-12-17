@@ -55,11 +55,11 @@ export default function ContactForm() {
             CONTACT US
           </span>
           <h2 className="font-display font-extrabold leading-[1.14] tracking-tight text-[28px] sm:text-[34px] lg:text-[40px] my-4">
-            Request a quote
+            Get in Touch
           </h2>
           <p className="text-[15.5px] text-[#5b564d] leading-relaxed mb-8">
-            Share your requirement and our team will get back to you with the right machine and a
-            clear quotation.
+            Planning a new bakery, expanding your unit or upgrading machinery? Contact our team to
+            explore our range, discuss your requirements and request a quotation.
           </p>
 
           <div className="space-y-4">

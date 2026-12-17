@@ -1,29 +1,14 @@
 import Reveal from "./Reveal";
 
 const steps = [
+  { title: "Product type", desc: "Bread, toast, cakes or round rolls." },
+  { title: "Production capacity", desc: "Your daily output requirement." },
+  { title: "Specifications", desc: "Dimensions, power and operating requirements." },
+  { title: "Available space", desc: "Make sure the machine fits your production area." },
+  { title: "Future expansion", desc: "Plan for growth in capacity." },
   {
-    title: "Understand Your Product Range",
-    desc: "First, identify the bakery products you manufacture. Bread, toast, cakes and round rolls may require different types of slicing equipment. Understanding your product range will help you identify the appropriate machine.",
-  },
-  {
-    title: "Estimate Your Production Volume",
-    desc: "Consider how many products your business needs to process regularly. Your production requirements will help determine the type of machine you should evaluate.",
-  },
-  {
-    title: "Check Machine Specifications",
-    desc: "Review the available machine specifications, dimensions and operating requirements. Make sure the equipment is suitable for your intended application.",
-  },
-  {
-    title: "Consider Your Production Space",
-    desc: "The available floor space and arrangement of your bakery facility should be considered before purchasing machinery. Proper planning can help maintain an organized production area.",
-  },
-  {
-    title: "Discuss Your Requirements with the Manufacturer",
-    desc: "Contact the machinery manufacturer to understand the available models and their applications. Sharing your product details and production requirements can make the selection process easier.",
-  },
-  {
-    title: "Evaluate Long-Term Business Requirements",
-    desc: "Consider your future production plans before selecting machinery. The equipment should be suitable for your current operations and the expected requirements of your business.",
+    title: "Manufacturer experience",
+    desc: "Choose a supplier with relevant industry knowledge and after-sales support.",
   },
 ];
 
@@ -36,13 +21,8 @@ export default function SelectionGuide() {
             BUYING GUIDE
           </span>
           <h2 className="font-display font-extrabold leading-[1.14] tracking-tight text-[28px] sm:text-[34px] lg:text-[40px] my-4">
-            How to Select the Right Bakery Machinery for Your Business?
+            How to Select the Right Bakery Machinery
           </h2>
-          <p className="text-[15.5px] text-[#5b564d] leading-relaxed">
-            Choosing bakery machinery requires an understanding of your products, production process
-            and business requirements. Before investing in equipment, it is useful to evaluate the
-            following points.
-          </p>
         </Reveal>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -65,9 +45,8 @@ export default function SelectionGuide() {
         </div>
 
         <Reveal>
-          <p className="max-w-[760px] mx-auto text-center mt-10 text-[15.5px] text-[#5b564d] leading-relaxed">
-            A careful evaluation of these factors can help businesses choose equipment that fits their
-            bakery operations.
+          <p className="max-w-[760px] mx-auto text-center mt-10 text-[15.5px] font-semibold text-ink leading-relaxed">
+            Discussing these points with an experienced manufacturer helps you pick the right equipment.
           </p>
         </Reveal>
       </div>

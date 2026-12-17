@@ -14,7 +14,7 @@ const address = {
 };
 
 const description =
-  "J. S. Engineering is a bakery machine manufacturer in Delhi NCR, established in 1948, offering High Speed Bread Slicers, High Speed Toast Slicers, Gravity Bread Slicers, Cake Slicing Machines, Round Roll Slicing Machines and Bakery Projects & Consultancy.";
+  "J. S. Engineering is a Delhi-based bakery machine manufacturer established in 1948 and now run by its third generation. It offers High Speed Bread Slicers, High Speed Toast Slicers, Gravity Bread Slicers, Cake Slicing Machines, Round Roll Slicing Machines and Bakery Projects & Consultancy, serving customers across India and abroad.";
 
 const organization = {
   "@type": "Organization",
