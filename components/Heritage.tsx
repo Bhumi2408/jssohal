@@ -59,8 +59,12 @@ export default function Heritage() {
 
         <Reveal>
           <p className="max-w-[820px] mx-auto text-center mt-8 text-[15.5px] text-[#5b564d] leading-relaxed">
-            We operate from Wazirpur Industrial Area, Delhi, and serve customers across India and in
-            international markets.
+            We operate from our manufacturing facility in Wazirpur Industrial Area, Delhi, a
+            well-known hub for industrial and engineering businesses. From here, we supply bakery
+            slicing machinery to commercial bakeries, bread plants and food-processing units across
+            Delhi NCR and other parts of India, and we also serve customers in international markets.
+            Our location makes it easy for local businesses to visit us, see our machines and discuss
+            their requirements in person.
           </p>
         </Reveal>
       </div>

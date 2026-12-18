@@ -22,6 +22,11 @@ export default function WhyChooseUs() {
           <h2 className="font-display font-extrabold leading-[1.14] tracking-tight text-[28px] sm:text-[34px] lg:text-[40px] my-4">
             Why Choose J. S. Engineering?
           </h2>
+          <p className="text-[15.5px] text-[#5b564d] leading-relaxed">
+            When you invest in production equipment, the experience and reliability of your bakery
+            machine manufacturer matter as much as the machine itself, and here is what you can expect
+            from us:
+          </p>
         </Reveal>
 
         <Reveal>

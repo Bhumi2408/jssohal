@@ -1,14 +1,29 @@
 import Reveal from "./Reveal";
 
 const steps = [
-  { title: "Product type", desc: "Bread, toast, cakes or round rolls." },
-  { title: "Production capacity", desc: "Your daily output requirement." },
-  { title: "Specifications", desc: "Dimensions, power and operating requirements." },
-  { title: "Available space", desc: "Make sure the machine fits your production area." },
-  { title: "Future expansion", desc: "Plan for growth in capacity." },
+  {
+    title: "Product type",
+    desc: "Start by deciding which product you will be slicing or handling, whether it is bread, toast, cakes or round rolls, because each product has a different size, softness and texture and needs a machine designed for it.",
+  },
+  {
+    title: "Production capacity",
+    desc: "Work out how much you need to produce every day or every hour, and choose a machine that can comfortably meet that output without being pushed to its limit all the time.",
+  },
+  {
+    title: "Specifications",
+    desc: "Check the machine dimensions, power requirement and operating conditions in advance, so you know it will work with your electrical supply and fit smoothly into your existing production line.",
+  },
+  {
+    title: "Available space",
+    desc: "Measure the area where the machine will be installed, and leave enough room around it for operators to work safely and for regular cleaning and maintenance.",
+  },
+  {
+    title: "Future expansion",
+    desc: "Think about how your bakery may grow in the next few years, and choose equipment that can support higher volumes or new products instead of replacing it too soon.",
+  },
   {
     title: "Manufacturer experience",
-    desc: "Choose a supplier with relevant industry knowledge and after-sales support.",
+    desc: "Choose a supplier with proven industry knowledge, a track record with similar bakeries and reliable support, since this directly affects how well the machine performs over time.",
   },
 ];
 
@@ -45,8 +60,12 @@ export default function SelectionGuide() {
         </div>
 
         <Reveal>
-          <p className="max-w-[760px] mx-auto text-center mt-10 text-[15.5px] font-semibold text-ink leading-relaxed">
-            Discussing these points with an experienced manufacturer helps you pick the right equipment.
+          <p className="max-w-[820px] mx-auto text-center mt-10 text-[15.5px] text-[#5b564d] leading-relaxed">
+            Choosing the right machine becomes much easier when you speak to an experienced{" "}
+            <strong className="text-ink">bakery machine manufacturer in Delhi NCR</strong> who
+            understands real production conditions. A good manufacturer will look at your product,
+            capacity and space together, and suggest equipment that matches your needs instead of
+            selling you something that is too small or unnecessarily complex.
           </p>
         </Reveal>
       </div>

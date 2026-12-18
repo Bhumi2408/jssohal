@@ -11,6 +11,7 @@ import WhyChooseUs from "@/components/WhyChooseUs";
 import Heritage from "@/components/Heritage";
 import WhoUses from "@/components/WhoUses";
 import SelectionGuide from "@/components/SelectionGuide";
+import WhatIsBakeryMachine from "@/components/WhatIsBakeryMachine";
 import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
 import Clients from "@/components/Clients";
@@ -51,6 +52,7 @@ export default function Home() {
       <About />
       <Counters />
       <Heritage />
+      <WhatIsBakeryMachine />
       <Expertise />
       <TopProducts />
       <WhyChooseUs />
